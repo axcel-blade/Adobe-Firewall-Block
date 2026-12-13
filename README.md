@@ -108,6 +108,16 @@ The tests only read the firewall; they never change it.
 | `src/products.rs` | List of supported programs |
 | `src/firewall.rs` | Adds, removes and lists rules |
 
+## Help and contributing
+
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Adding an app](docs/ADDING_APPS.md)
+- [Support](SUPPORT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+
 ## License
 
 See [LICENSE](LICENSE).
