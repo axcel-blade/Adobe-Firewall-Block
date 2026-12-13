@@ -11,8 +11,15 @@ alone.
 ## Requirements
 
 - Windows with Windows Firewall turned on
-- [Rust](https://rustup.rs) 1.85 or newer, to build the tool
+- [Rust](https://rustup.rs) 1.85 or newer, only if you build the tool yourself
 - Administrator rights
+
+## Download
+
+Get `adobe-firewall-block.exe` from the
+[latest release](https://github.com/axcel-blade/Adobe-Firewall-Block/releases/latest)
+and double-click it. It isn't digitally signed, so Windows may show an "Unknown
+publisher" warning.
 
 ## Build and run
 
